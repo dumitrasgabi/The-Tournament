@@ -1,0 +1,36 @@
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.exe
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.deps.json
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.runtimeconfig.json
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.dll
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.pdb
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The_Tournament.Form1.resources
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.csproj.GenerateResource.cache
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.AssemblyInfoInputs.cache
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.AssemblyInfo.cs
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.csproj.CoreCompileInputs.cache
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.dll
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\refint\The Tournament.dll
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.pdb
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.genruntimeconfig.cache
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\ref\The Tournament.dll
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The_Tournament.Form2.resources
+C:\Users\Gabi Dumitras\OneDrive\Desktop\Cursuri_Seminarii\Licenta\The Tournament\The Tournament\obj\Debug\net8.0-windows\The_Tournament.Form3.resources
+C:\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.exe
+C:\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.deps.json
+C:\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.runtimeconfig.json
+C:\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.dll
+C:\The Tournament\The Tournament\bin\Debug\net8.0-windows\The Tournament.pdb
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The_Tournament.Form1.resources
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The_Tournament.Form2.resources
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The_Tournament.Properties.Resources.resources
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.csproj.GenerateResource.cache
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.GeneratedMSBuildEditorConfig.editorconfig
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.AssemblyInfoInputs.cache
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.AssemblyInfo.cs
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.csproj.CoreCompileInputs.cache
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.dll
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\refint\The Tournament.dll
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.pdb
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\The Tournament.genruntimeconfig.cache
+C:\The Tournament\The Tournament\obj\Debug\net8.0-windows\ref\The Tournament.dll

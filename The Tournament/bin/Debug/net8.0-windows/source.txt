@@ -1,0 +1,16 @@
+1|Real Betis|88
+2|Copenhagen|88
+3|Metz|87
+4|Bologna|85
+5|Nottingham|85
+6|Rio Ave|85
+7|Excelsior|83
+8|Shkendija|82
+9|Legia Warszawa|80
+10|Midtjylland|79
+11|Ilves Tampere|78
+12|Univ. Craiova|78
+13|Rosenborg|77
+14|Basaksehir|76
+15|Shelbourne|76
+16|Astana|75
